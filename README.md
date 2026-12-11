@@ -1,6 +1,6 @@
 # Hi, I'm Zaky 👋
 
-Fullstack developer and final-year Informatics student at UPN Veteran Jakarta, based in Jakarta, Indonesia.
+IT Lead at [Huba](https://huba.co.id), fullstack developer and final-year Informatics student at UPN Veteran Jakarta, based in Jakarta, Indonesia.
 I build web apps from front to back, and I like setting up how they get deployed too.
 
 ## Tech stack
