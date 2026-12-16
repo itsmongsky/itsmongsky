@@ -6,9 +6,9 @@ I build web apps from front to back, and I like setting up how they get deployed
 ## Tech stack
 
 - **Frontend:** Next.js, React, TypeScript, Tailwind CSS
-- **Backend:** Node.js, Hono, Express, Go Fiber
-- **Database:** PostgreSQL, MongoDB, Drizzle ORM, Supabase
-- **DevOps:** Docker, Jenkins, Ansible, Cloudflare
+- **Backend:** Node.js, Hono, Express, Laravel
+- **Database:** PostgreSQL, MySQL, Drizzle ORM, Supabase
+- **DevOps:** Docker, Nginx, GitLab CI
 
 ## Projects
 
