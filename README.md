@@ -20,7 +20,7 @@ I build web apps from front to back, and I like setting up how they get deployed
 | iNsight (team capstone) | Customer segmentation and churn prediction | React, Node.js, Python, MongoDB |
 | [Yuliana Fresh Juice](https://yulianajuice.com) | Company profile website for a juice business | React, Vite, Tailwind CSS |
 | [Bisnis Laundry Digital](https://bisnislaundrydigital.com) | Product catalogue website for a laundry machine business | React, TypeScript, Tailwind CSS |
-| [Panakayu Archery](https://panakayuarchery.com) | Archery management system, where I maintain and fix features | Laravel, Alpine.js, Tailwind CSS |
+| [Panakayu Archery](https://panakayuarchery.com) | Archery event platform, where I built merchandise ordering, registration checkout, accommodation booking and real-time scoreboards | Laravel, Alpine.js, Tailwind CSS |
 | [KGiTON](https://www.kgiton.com) | Company website and Flutter SDK documentation site | React, Vite, Tailwind CSS |
 | [PT Sutton Gemilang Indonesia](https://suttonindonesia.com) | Company profile website | HTML, CSS, Bootstrap, JavaScript |
 
