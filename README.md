@@ -17,7 +17,7 @@ I build web apps from front to back, and I like setting up how they get deployed
 | [DanaBareng](https://dana-bareng.mongsky.tech) | Fund transparency platform for a youth organisation | Next.js, Hono, PostgreSQL |
 | [Invoice App](https://github.com/itsmongsky/INVOICE-APP) | Multi-step invoice and shipping receipt generator | Next.js, Go Fiber, PostgreSQL, Docker |
 | [Intern Attendance](https://github.com/itsmongsky/absensi-magang) | Selfie check-in/out, absence reports and an admin panel | React, Express, MongoDB |
-| iNsight (team capstone) | Customer segmentation and churn prediction | React, Node.js, Python, MongoDB |
+| iNsight (team capstone) | Customer segmentation and churn prediction | React, Node.js, Supabase |
 | [Yuliana Fresh Juice](https://yulianajuice.com) | Company profile website for a juice business | React, Vite, Tailwind CSS |
 | [Bisnis Laundry Digital](https://bisnislaundrydigital.com) | Product catalogue website for a laundry machine business | React, TypeScript, Tailwind CSS |
 | [Panakayu Archery](https://panakayuarchery.com) | Archery event platform, where I built merchandise ordering, registration checkout, accommodation booking and real-time scoreboards | Laravel, Alpine.js, Tailwind CSS |
